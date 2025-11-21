@@ -1,6 +1,6 @@
 const TelegramBot = require('node-telegram-bot-api');
 
-// const TOKEN = '8567444871:AAE2cuh6q8aM8I5ljaMfLRo8L78a5kOSefk'
+
 
 
 console.log(process.env.BOT_TOKEN);
